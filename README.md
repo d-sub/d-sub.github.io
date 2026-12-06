@@ -10,5 +10,6 @@ automatically by GitHub Actions on every push to `main`.
 |------|------|---------|
 | Home | `docs/index.md` | Intro / about |
 | Competition Experience | `docs/experience.md` | Summary of competitions + placements |
+| Certifications | `docs/certifications.md` | Industry certifications held |
 | Score Reports | `docs/score-reports.md` | Verified NCL report links |
 
