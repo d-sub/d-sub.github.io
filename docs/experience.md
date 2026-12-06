@@ -62,7 +62,7 @@ A Southern California regional competition that opens with a capture-the-flag
 qualifier and culminates in a final that combines a CTF, a red-team penetration
 test, and a blue-team hardening challenge run simultaneously.
 
-**1st Place. 2025**
+**1st Place 2025.**
 
 **Team Member.** CTF-focused role covering cryptography, log analysis, and web
 exploitation.
