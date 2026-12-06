@@ -1,0 +1,5 @@
+# Pinned for reproducible builds (local venv == GitHub Actions).
+# mkdocs-material pulls mkdocs, pymdown-extensions, etc. as dependencies.
+# To upgrade later: `pip install -U mkdocs-material` then re-pin these lines.
+mkdocs==1.6.1
+mkdocs-material==9.8.2
